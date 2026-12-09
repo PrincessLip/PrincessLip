@@ -1,12 +1,22 @@
-<img width="736" alt="image" src="https://github.com/user-attachments/assets/42589628-d500-4e64-9726-2accc9440ca5"/>
-
 <p align="center">
-  㞫 𓈒 ⎯ ˙ ʟɪᴘ
+  <img width="550" height="340" alt="image" src="https://github.com/user-attachments/assets/1a42b3c1-21d0-427b-9037-00588bf42b6a" />
 </p>
 
 <p align="center">
-  𓏸𓈒 𝟣𝟩 ⌢ <a href="https://wasabi.atabook.org/">ꜱɪɢɴ ᴀᴛᴀ</a> ✿
-  
+  '     lip̲     ℇʂ
 </p>
-<p align="center"> I lab Stenny
+
+<p align="center">
+  h̲e / him
+</p>
+
+<p align="center">    ♡    
+  <a href="https://wasabi.atabook.org/" style="color: black; text-decoration: none;">
+ s-ata
+  </a>    /
+</p>
+
+
+<p align="center">
+  I lab Stenny
 </p>
