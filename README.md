@@ -16,8 +16,6 @@
   </a>    /
 </p>
 
-
 <p align="center">
   Int + c*h freely
-  I lab Stenny
 </p>
