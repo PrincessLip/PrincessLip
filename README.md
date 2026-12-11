@@ -17,5 +17,5 @@
 </p>
 
 <p align="center">
-  huzz hmu y
+  huzz hmu
 </p>
