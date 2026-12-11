@@ -17,5 +17,5 @@
 </p>
 
 <p align="center">
-  Int + c*h freely
+  huzz hmu y
 </p>
